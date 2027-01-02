@@ -186,64 +186,64 @@ importers:
   .:
     dependencies:
       '@astrojs/markdown-remark':
-        specifier: ^7.3.0
+        specifier: 7.4.0
         version: 7.4.0
       '@astrojs/mdx':
-        specifier: ^8.0.0
+        specifier: 8.2.1
         version: 8.2.1(@astrojs/markdown-remark@7.4.0)(@astrojs/markdown-satteri@0.5.1)(astro@7.5.5(@astrojs/markdown-remark@7.4.0)(@types/node@26.6.12)(yaml@2.9.1))
       '@astrojs/react':
-        specifier: ^7.0.0
+        specifier: 7.1.11
         version: 7.1.11(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(astro@7.5.5(@astrojs/markdown-remark@7.4.0)(@types/node@26.6.12)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.6(@types/node@26.6.12)(yaml@2.9.1))
       '@astrojs/rss':
-        specifier: ^4.0.18
+        specifier: 4.0.20
         version: 4.0.20
       '@astrojs/sitemap':
-        specifier: ^3.7.3
+        specifier: 3.7.8
         version: 3.7.8
       '@types/react':
-        specifier: ^19.2.17
+        specifier: 19.3.4
         version: 19.3.4
       '@types/react-dom':
-        specifier: ^19.2.3
+        specifier: 19.3.0
         version: 19.3.0(@types/react@19.3.4)
       astro:
-        specifier: ^7.0.0
+        specifier: 7.5.5
         version: 7.5.5(@astrojs/markdown-remark@7.4.0)(@types/node@26.6.12)(yaml@2.9.1)
       astro-seo:
-        specifier: ^1.1.0
+        specifier: 1.2.0
         version: 1.2.0
       react:
-        specifier: ^19.2.7
+        specifier: 19.3.1
         version: 19.3.1
       react-dom:
-        specifier: ^19.2.7
+        specifier: 19.3.1
         version: 19.3.1(react@19.3.1)
       rehype-katex:
-        specifier: ^7.0.1
+        specifier: 7.0.1
         version: 7.0.1
       rehype-stringify:
-        specifier: ^10.0.1
+        specifier: 10.0.1
         version: 10.0.1
       remark-breaks:
-        specifier: ^4.0.0
+        specifier: 4.0.0
         version: 4.0.0
       remark-math:
-        specifier: ^6.0.0
+        specifier: 6.0.0
         version: 6.0.0
       remark-parse:
-        specifier: ^11.0.0
+        specifier: 11.0.0
         version: 11.0.0
       remark-rehype:
-        specifier: ^11.1.2
+        specifier: 11.1.2
         version: 11.1.2
       satori:
-        specifier: ^0.67.0
+        specifier: 0.67.2
         version: 0.67.2
       sharp:
-        specifier: ^0.35.0
+        specifier: 0.35.6
         version: 0.35.6(@types/node@26.6.12)
       unified:
-        specifier: ^11.0.5
+        specifier: 11.0.6
         version: 11.0.6
 
 packages:
